@@ -19,9 +19,9 @@ this page gives an overview of the different benchmarks
   * execute measurePerformance.sh in examples/md/
 
 ## sph container comparison
-
-![image](https://user-images.githubusercontent.com/38119442/42009623-29eb629e-7ac6-11e8-9369-3659a7aadc67.png)
-![image](https://user-images.githubusercontent.com/38119442/42009633-2f24c8e0-7ac6-11e8-8840-4343dbfaed3e.png)
+(as of https://github.com/AutoPas/AutoPas/pull/66/commits/971b92caecd3a00b2ac9ffad1170dbdf3be51c82)
+![image](https://user-images.githubusercontent.com/38119442/42074473-713610b8-7ba7-11e8-8550-929565e8e355.png)
+![image](https://user-images.githubusercontent.com/38119442/42074476-761f391a-7ba7-11e8-88fb-d3b1219aec9c.png)
 
 * simulation setting:
   * sph particles
