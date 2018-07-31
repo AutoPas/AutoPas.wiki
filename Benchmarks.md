@@ -1,8 +1,8 @@
 # Benchmarks
 this page gives an overview of the different benchmarks
 ## LJ-container-comparison
-![image](https://user-images.githubusercontent.com/38119442/39743860-493db194-52dd-11e8-9d2a-4bb92036247f.png)
-
+![containercomp](https://user-images.githubusercontent.com/2656700/43449175-16457172-94b0-11e8-99ae-eb42af982ff7.png)
+* Revision: [f75ccea](https://github.com/AutoPas/AutoPas/tree/f75ccea174fbab8a73c92515d6b9ecde819e3b1f)
 * simulation setting:
   * single-centered LJ
   * numparticles as shown
