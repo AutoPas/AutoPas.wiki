@@ -1,22 +1,31 @@
 # Benchmarks
 this page gives an overview of the different benchmarks
 ## LJ-container-comparison
-![containercomp](https://user-images.githubusercontent.com/2656700/43449175-16457172-94b0-11e8-99ae-eb42af982ff7.png)
-* Revision: [f75ccea](https://github.com/AutoPas/AutoPas/tree/f75ccea174fbab8a73c92515d6b9ecde819e3b1f)
+### Without OpenMP:
+<img width="600" src="https://user-images.githubusercontent.com/2656700/49452175-f500b780-f7e0-11e8-9c95-0111295087f3.png">
+
+### With OpenMP (8 Threads):
+<img width="600" src="https://user-images.githubusercontent.com/2656700/49452177-f500b780-f7e0-11e8-8319-347012000057.png">
+
+
+### Configuration
+
+* Revision: [321758c](https://github.com/AutoPas/AutoPas/tree/321758ca78f8fd005b78d21380b45e9ebd6f7aae)
 * simulation setting:
   * single-centered LJ
   * numparticles as shown
   * boxsize: 10x10x10
   * cutoff: 1
-  * thus 1000 boxes for linked-cells
+  * thus 1000 (+728 halo) cells for linked-cells
   * just a benchmark, thus no particle access, movement or updating of container structure
 * build parameters:
   * vectorization = native (Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz) so AVX2
-  * no openmp, single threaded
   * release mode
   * everything else disabled
 * to reproduce:
-  * execute measurePerformance.sh in examples/md/
+  * look into examples/md-flexible/ ...
+  * execute measurePerformance.sh [path/to/md-felxible]
+  * plot via plotScript.gp
 
 ## sph container comparison
 (as of https://github.com/AutoPas/AutoPas/pull/66/commits/971b92caecd3a00b2ac9ffad1170dbdf3be51c82)
