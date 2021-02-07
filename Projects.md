@@ -1,0 +1,54 @@
+# Project Ideas
+
+This page lists Project Ideas that may or may not be pursued. If you want to work on something, have a plan on how to expand an listed idea, or want to suggest a completely new idea contact the project owners.
+
+How to read this document:
+* If something is marked as **Possible Thesis** the topic is more or less open for grabs.
+* If the topic is in `[ ]` it is currently reserved for someone.
+* Anything else needs further input.
+
+## Performance modeling
+
+## Algorithms
+
+### Container
+
+* **Possible Thesis** Sorted Neighbor Algorithms:
+  * Reference Containers: Sort particles by cells or similar. When sorting happens in-place memory allocation should be ok-ish-er
+  * Pseudo Verlet Lists paper -> Cell-based, sort for cell interaction, for every particle store start / stop index
+  * Look at different sorting algorithms
+  * in-place sorting
+  * Issues: [#418](https://github.com/AutoPas/AutoPas/issues/418) [#356](https://github.com/AutoPas/AutoPas/issues/356)
+
+* Reference Container style for all containers -> more efficient conversion
+
+* [_Performance analysis and optimization_]
+  * for_each instead of iterators -> #434
+  * Look for arbitrary inefficiencies and resolve them
+  * Issues: #434 #321
+
+### Parallelization
+
+### Vectorization
+
+* [_Functor as lambda_]
+  * replace iterators with `AutoPas::for_each`
+  * SoA generation from AoS on the fly by shuffling. [Relevant Article](https://software.intel.com/en-us/articles/3d-vector-normalization-using-256-bit-intel-advanced-vector-extensions-intel-avx)
+  * Permutations
+  * Multi-centered Molecules
+
+* [_Efficient VCL_]
+  * Issues: #396 #574 #437
+
+## AutoTuning
+
+* Reinforcement learning
+
+* Precision Comparisons-> Tuning?
+
+* **Possible Thesis** MPI-Parallel Tuning strategies on inhomogeneous scenarios
+  * Issues: #410
+
+* Hierarchical tuning
+    * Decision Trees (?)
+  * Issues: #557 #426
