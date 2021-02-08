@@ -18,7 +18,7 @@ How to read this document:
   * Pseudo Verlet Lists paper -> Cell-based, sort for cell interaction, for every particle store start / stop index
   * Look at different sorting algorithms
   * in-place sorting
-  * Issues: [#418](https://github.com/AutoPas/AutoPas/issues/418) [#356](https://github.com/AutoPas/AutoPas/issues/356)
+  * [Issues can be found here](https://github.com/AutoPas/AutoPas/projects/2)
 
 * **[MORE INPUT NEEDED]** Reference Container style for all containers -> more efficient conversion
 
