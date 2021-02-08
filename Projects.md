@@ -13,16 +13,16 @@ How to read this document:
 
 ### Container
 
-* **Possible Thesis** Sorted Neighbor Algorithms:
+* **[POSSIBLE THESIS]** Sorted Neighbor Algorithms:
   * Reference Containers: Sort particles by cells or similar. When sorting happens in-place memory allocation should be ok-ish-er
   * Pseudo Verlet Lists paper -> Cell-based, sort for cell interaction, for every particle store start / stop index
   * Look at different sorting algorithms
   * in-place sorting
   * Issues: [#418](https://github.com/AutoPas/AutoPas/issues/418) [#356](https://github.com/AutoPas/AutoPas/issues/356)
 
-* Reference Container style for all containers -> more efficient conversion
+* **[MORE INPUT NEEDED]** Reference Container style for all containers -> more efficient conversion
 
-* [_Performance analysis and optimization_]
+* **[RESERVED]** Performance analysis and optimization
   * for_each instead of iterators -> #434
   * Look for arbitrary inefficiencies and resolve them
   * Issues: #434 #321
@@ -31,24 +31,24 @@ How to read this document:
 
 ### Vectorization
 
-* [_Functor as lambda_]
+* **[RESERVED]** Functor as lambda
   * replace iterators with `AutoPas::for_each`
   * SoA generation from AoS on the fly by shuffling. [Relevant Article](https://software.intel.com/en-us/articles/3d-vector-normalization-using-256-bit-intel-advanced-vector-extensions-intel-avx)
   * Permutations
   * Multi-centered Molecules
 
-* [_Efficient VCL_]
+* **[RESERVED]** Efficient VCL
   * Issues: #396 #574 #437
 
 ## AutoTuning
 
-* Reinforcement learning
+* **[MORE INPUT NEEDED]** Reinforcement learning
 
-* Precision Comparisons-> Tuning?
+* **[MORE INPUT NEEDED]** Precision Comparisons-> Tuning?
 
-* **Possible Thesis** MPI-Parallel Tuning strategies on inhomogeneous scenarios
+* **[POSSIBLE THESIS]** MPI-Parallel Tuning strategies on inhomogeneous scenarios
   * Issues: #410
 
-* Hierarchical tuning
+* **[MORE INPUT NEEDED]** Hierarchical tuning
     * Decision Trees (?)
   * Issues: #557 #426
