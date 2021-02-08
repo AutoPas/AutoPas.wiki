@@ -1,6 +1,6 @@
 # Project Ideas
 
-This page lists Project Ideas that may or may not be pursued. If you want to work on something, have a plan on how to expand an listed idea, or want to suggest a completely new idea contact the project owners.
+This page lists Project Ideas that may or may not be pursued. If you want to work on something, have a plan on how to expand a listed idea, or want to suggest a completely new idea contact the project owners.
 
 How to read this document:
 * If something is marked as **[POSSIBLE THESIS]** the topic is more or less open for grabs.
@@ -35,7 +35,7 @@ How to read this document:
 
 * **[RESERVED]** Functor as lambda
   * replace iterators with `AutoPas::for_each`
-  * SoA generation from AoS on the fly by shuffling. [Relevant Article](https://software.intel.com/en-us/articles/3d-vector-normalization-using-256-bit-intel-advanced-vector-extensions-intel-avx)
+  * SoA generation from AoS on the fly by shuffling. [Relevant article](https://software.intel.com/en-us/articles/3d-vector-normalization-using-256-bit-intel-advanced-vector-extensions-intel-avx)
   * Permutations
   * Multi-centered Molecules
 
