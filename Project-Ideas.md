@@ -25,7 +25,7 @@ How to read this document:
 * **[RESERVED]** Performance analysis and optimization
   * for_each instead of iterators -> #434
   * Look for arbitrary inefficiencies and resolve them
-  * Issues: #434 #321
+  * Issues: [#434](https://github.com/AutoPas/AutoPas/issues/434) [#321](https://github.com/AutoPas/AutoPas/issues/321)
 
 ### Parallelization
 
@@ -38,7 +38,7 @@ How to read this document:
   * Multi-centered Molecules
 
 * **[RESERVED]** Efficient VCL
-  * Issues: #396 #574 #437
+  * Issues: [#396](https://github.com/AutoPas/AutoPas/issues/396) [#574](https://github.com/AutoPas/AutoPas/issues/574) [#437](https://github.com/AutoPas/AutoPas/issues/437)
 
 ## AutoTuning
 
@@ -47,8 +47,8 @@ How to read this document:
 * **[MORE INPUT NEEDED]** Precision Comparisons-> Tuning?
 
 * **[POSSIBLE THESIS]** MPI-Parallel Tuning strategies on inhomogeneous scenarios
-  * Issues: #410
+  * Issues: [#410](https://github.com/AutoPas/AutoPas/issues/410)
 
 * **[MORE INPUT NEEDED]** Hierarchical tuning
     * Decision Trees (?)
-  * Issues: #557 #426
+  * Issues: [#557](https://github.com/AutoPas/AutoPas/issues/557) [#426](https://github.com/AutoPas/AutoPas/issues/426)
