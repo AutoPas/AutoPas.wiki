@@ -4,7 +4,7 @@ This page lists Project Ideas that may or may not be pursued. If you want to wor
 
 How to read this document:
 * If something is marked as **[POSSIBLE THESIS]** the topic is more or less open for grabs.
-* If the topic is in **[RESERVED]** it is currently reserved for someone.
+* If the topic is **[RESERVED]** it is currently reserved for someone.
 * Anything else needs further input.
 
 ## Performance modeling
