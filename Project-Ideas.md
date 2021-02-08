@@ -15,12 +15,14 @@ How to read this document:
 
 * **[POSSIBLE THESIS]** Sorted Neighbor Algorithms:
   * Reference Containers: Sort particles by cells or similar. When sorting happens in-place memory allocation should be ok-ish-er
-  * Pseudo Verlet Lists paper -> Cell-based, sort for cell interaction, for every particle store start / stop index
+  * Pseudo Verlet Lists paper -> Cell-based, sort for cell interaction, for every particle store start/stop index
   * Look at different sorting algorithms
   * in-place sorting
   * [Issues can be found here](https://github.com/AutoPas/AutoPas/projects/2)
 
-* **[MORE INPUT NEEDED]** Reference Container style for all containers -> more efficient conversion
+* **[MORE INPUT NEEDED]** Reference Container style for all containers 
+  * Could lead to more efficient conversion between containers
+  * Depends on further investigation of LCR
 
 * **[RESERVED]** Performance analysis and optimization
   * for_each instead of iterators -> #434
