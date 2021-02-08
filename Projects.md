@@ -3,8 +3,8 @@
 This page lists Project Ideas that may or may not be pursued. If you want to work on something, have a plan on how to expand an listed idea, or want to suggest a completely new idea contact the project owners.
 
 How to read this document:
-* If something is marked as **Possible Thesis** the topic is more or less open for grabs.
-* If the topic is in `[ ]` it is currently reserved for someone.
+* If something is marked as **[POSSIBLE THESIS]** the topic is more or less open for grabs.
+* If the topic is in **[RESERVED]** it is currently reserved for someone.
 * Anything else needs further input.
 
 ## Performance modeling
