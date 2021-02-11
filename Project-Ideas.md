@@ -27,7 +27,7 @@ How to read this document:
   * Could lead to more efficient conversion between containers
   * Depends on further investigation of LCR
 
-* **[RESERVED<!--FOO-->]** Performance analysis and optimization
+* **[RESERVED<!--Tobias-->]** Performance analysis and optimization
   * for_each instead of iterators -> #434
   * Look for arbitrary inefficiencies and resolve them
   * Issues: [#434](https://github.com/AutoPas/AutoPas/issues/434) [#321](https://github.com/AutoPas/AutoPas/issues/321)
@@ -36,13 +36,13 @@ How to read this document:
 
 ### Vectorization
 
-* **[RESERVED]** Functor as lambda
+* **[RESERVED<!--Ludwig via Kokkos-->]** Functor as lambda
   * replace iterators with `AutoPas::for_each`
   * SoA generation from AoS on the fly by shuffling. [Relevant article](https://software.intel.com/en-us/articles/3d-vector-normalization-using-256-bit-intel-advanced-vector-extensions-intel-avx)
   * Permutations
   * Multi-centered Molecules
 
-* **[RESERVED]** Efficient VCL
+* **[RESERVED<!--evtl Tobias via Performance Analysis-->]** Efficient VCL
   * Issues: [#396](https://github.com/AutoPas/AutoPas/issues/396) [#574](https://github.com/AutoPas/AutoPas/issues/574) [#437](https://github.com/AutoPas/AutoPas/issues/437)
 
 ## AutoTuning
