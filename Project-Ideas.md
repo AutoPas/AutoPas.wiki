@@ -57,6 +57,8 @@ How to read this document:
   * Group tuning of similar subdomains
   * Normalize tuning results of all subdomains and apply knowledge to others
 
-* **[MORE INPUT NEEDED]** Hierarchical tuning
-    * Decision Trees (?)
+* **[POSSIBLE THESIS]** Hierarchical tuning
+  * Create a tuning strategy that represents configurations as a hierarchical structure
+  * Tuning via decision Trees
+  * If applicable map the hierarchical format on existing strategies.
   * Issues: [#557](https://github.com/AutoPas/AutoPas/issues/557) [#426](https://github.com/AutoPas/AutoPas/issues/426)
