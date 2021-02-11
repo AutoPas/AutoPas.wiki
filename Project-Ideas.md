@@ -50,6 +50,9 @@ How to read this document:
 
 * **[POSSIBLE THESIS]** MPI-Parallel Tuning strategies on inhomogeneous scenarios
   * Issues: [#410](https://github.com/AutoPas/AutoPas/issues/410)
+  * Find a metric to judge the similarity of subdomains
+  * Group tuning of similar subdomains
+  * Normalize tuning results of all subdomains and apply knowledge to others
 
 * **[MORE INPUT NEEDED]** Hierarchical tuning
     * Decision Trees (?)
