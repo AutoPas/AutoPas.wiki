@@ -12,6 +12,9 @@ How to read this document:
 ## Algorithms
 
 ### Container
+* **[POSSIBLE THESIS]** Space-Adaptive Container
+  * e.g. Linked Cells with irregular grid (octree?)
+  * needs custorm parallelization strategies
 
 * **[POSSIBLE THESIS]** Sorted Neighbor Algorithms:
   * Reference Containers: Sort particles by cells or similar. When sorting happens in-place memory allocation should be ok-ish-er
