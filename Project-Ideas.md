@@ -62,3 +62,8 @@ How to read this document:
   * Tuning via decision Trees
   * If applicable map the hierarchical format on existing strategies.
   * Issues: [#557](https://github.com/AutoPas/AutoPas/issues/557) [#426](https://github.com/AutoPas/AutoPas/issues/426)
+
+* **[MORE INPUT NEEDED]** More sophisticated extrapolation algorithms
+  * Currently predictive-tuning uses regression or some form of Newton or Lagrange polynomial.
+  * Look at things like e.g. Richardson Extrapolation
+  * Analyse behavior in differently changing scenarios: linear (e.g. Spinodal Decomposition), chaotic (exploding liquid), oscillating (???)
