@@ -60,6 +60,7 @@ How to read this document:
 * **[POSSIBLE THESIS]** Hierarchical tuning
   * Create a tuning strategy that represents configurations as a hierarchical structure
   * Tuning via decision Trees
+  * Fuzzy logic (?)
   * If applicable map the hierarchical format on existing strategies.
   * Issues: [#557](https://github.com/AutoPas/AutoPas/issues/557) [#426](https://github.com/AutoPas/AutoPas/issues/426)
 
