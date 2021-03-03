@@ -16,7 +16,7 @@ How to read this document:
   * e.g. Linked Cells with irregular grid (octree?)
   * needs custom parallelization strategies
 
-* **[POSSIBLE THESIS]** Sorted Neighbor Algorithms:
+* **[RESERVED<!--Jonas-->]** Sorted Neighbor Algorithms:
   * Reference Containers: Sort particles by cells or similar. When sorting happens in-place memory allocation should be ok-ish-er
   * Pseudo Verlet Lists paper -> Cell-based, sort for cell interaction, for every particle store start/stop index
   * Look at different sorting algorithms
