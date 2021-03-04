@@ -12,7 +12,7 @@ How to read this document:
 ## Algorithms
 
 ### Container
-* **[POSSIBLE THESIS]** Space-Adaptive Container
+* **[RESERVED<!--Johannes S-->]** Space-Adaptive Container
   * e.g. Linked Cells with irregular grid (octree?)
   * needs custom parallelization strategies
 
