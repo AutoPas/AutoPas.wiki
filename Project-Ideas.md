@@ -67,4 +67,17 @@ How to read this document:
 * **[MORE INPUT NEEDED]** More sophisticated extrapolation algorithms
   * Currently predictive-tuning uses regression or some form of Newton or Lagrange polynomial.
   * Look at things like e.g. Richardson Extrapolation
-  * Analyse behavior in differently changing scenarios: linear (e.g. Spinodal Decomposition), chaotic (exploding liquid), oscillating (???)
+  * Analyse behavior in different changing scenarios: linear (e.g. Spinodal Decomposition), chaotic (exploding liquid), oscillating (???)
+
+## Software Design
+
+### MD-Flexible
+* **[POSSIBLE THESES]** New N-Body Simulation Types
+  * Extend MD-Flexible to SPH -> other functors and particles
+  * Extend MD-Flexible to DEM -> new functors and particles
+  * Other time integration methods
+  * Generate an executable for each simulation type.
+
+* **[POSSIBLE THESIS]** MD-Flexible MPI Parallel
+  * Regular Domain Decomposition
+  * Simple Load Balancing (Diffusive -> ALL?)
