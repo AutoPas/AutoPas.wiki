@@ -51,13 +51,13 @@ How to read this document:
 
 * **[MORE INPUT NEEDED]** Precision Comparisons-> Tuning?
 
-* **[POSSIBLE THESIS]** MPI-Parallel Tuning strategies on inhomogeneous scenarios
+* **[RESERVED<!--Johannes Kroll-->]** MPI-Parallel Tuning strategies on inhomogeneous scenarios
   * Issues: [#410](https://github.com/AutoPas/AutoPas/issues/410)
   * Find a metric to judge the similarity of subdomains
   * Group tuning of similar subdomains
   * Normalize tuning results of all subdomains and apply knowledge to others
 
-* **[POSSIBLE THESIS]** Hierarchical tuning
+* **[RESERVED<!--David-->]** Hierarchical tuning
   * Create a tuning strategy that represents configurations as a hierarchical structure
   * Tuning via decision Trees
   * Fuzzy logic (?)
@@ -72,12 +72,12 @@ How to read this document:
 ## Software Design
 
 ### MD-Flexible
-* **[POSSIBLE THESES]** New N-Body Simulation Types
+* **[POSSIBLE THESES<!--evtl Raphael-->]** New N-Body Simulation Types
   * Extend MD-Flexible to SPH -> other functors and particles
   * Extend MD-Flexible to DEM -> new functors and particles
   * Other time integration methods
   * Generate an executable for each simulation type.
 
-* **[POSSIBLE THESIS]** MD-Flexible MPI Parallel
+* **[POSSIBLE THESIS<!--evtl Raphael-->]** MD-Flexible MPI Parallel
   * Regular Domain Decomposition
   * Simple Load Balancing (Diffusive -> ALL?)
