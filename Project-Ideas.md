@@ -57,7 +57,7 @@ How to read this document:
   * Group tuning of similar subdomains
   * Normalize tuning results of all subdomains and apply knowledge to others
 
-* **[RESERVED<!--David-->]** Hierarchical tuning
+* **[POSSIBLE THESIS]** Hierarchical tuning
   * Create a tuning strategy that represents configurations as a hierarchical structure
   * Tuning via decision Trees
   * Fuzzy logic (?)
