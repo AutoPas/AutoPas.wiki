@@ -72,12 +72,12 @@ How to read this document:
 ## Software Design
 
 ### MD-Flexible
-* **[POSSIBLE THESES<!--evtl Raphael-->]** New N-Body Simulation Types
+* **[RESERVED<!--Raphael-->]** New N-Body Simulation Types
   * Extend MD-Flexible to SPH -> other functors and particles
   * Extend MD-Flexible to DEM -> new functors and particles
   * Other time integration methods
   * Generate an executable for each simulation type.
 
-* **[POSSIBLE THESIS<!--evtl Raphael-->]** MD-Flexible MPI Parallel
+* **[RESERVED<!--Jacky-->]** MD-Flexible MPI Parallel
   * Regular Domain Decomposition
   * Simple Load Balancing (Diffusive -> ALL?)
