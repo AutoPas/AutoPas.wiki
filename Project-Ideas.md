@@ -32,6 +32,10 @@ How to read this document:
   * Look for arbitrary inefficiencies and resolve them
   * Issues: [#434](https://github.com/AutoPas/AutoPas/issues/434) [#321](https://github.com/AutoPas/AutoPas/issues/321)
 
+* **[POSSIBLE THESIS]** Investigation into VCL
+  * Performance analysis
+  * Build clusters via Octree
+
 ### Parallelization
 
 ### Vectorization
