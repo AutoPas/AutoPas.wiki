@@ -40,6 +40,10 @@ How to read this document:
 
 ### Vectorization
 
+* **[POSSIBLE THESIS]** Intrinsics Wrappers
+  * Rewrite LJFunctorAVX with an intrinsic wrapper library
+  * Check if there is one that also covers ARM
+
 * **[RESERVED<!--Ludwig via Kokkos-->]** Functor as lambda
   * replace iterators with `AutoPas::for_each`
   * SoA generation from AoS on the fly by shuffling. [Relevant article](https://software.intel.com/en-us/articles/3d-vector-normalization-using-256-bit-intel-advanced-vector-extensions-intel-avx)
