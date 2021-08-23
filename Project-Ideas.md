@@ -12,10 +12,6 @@ How to read this document:
 ## Algorithms
 
 ### Container
-* **[RESERVED<!--Johannes S-->]** Space-Adaptive Container
-  * e.g. Linked Cells with irregular grid (octree?)
-  * needs custom parallelization strategies
-
 * **[RESERVED<!--Jonas-->]** Sorted Neighbor Algorithms:
   * Reference Containers: Sort particles by cells or similar. When sorting happens in-place memory allocation should be ok-ish-er
   * Pseudo Verlet Lists paper -> Cell-based, sort for cell interaction, for every particle store start/stop index
@@ -59,12 +55,6 @@ How to read this document:
 
 * **[MORE INPUT NEEDED]** Precision Comparisons-> Tuning?
 
-* **[RESERVED<!--Johannes Kroll-->]** MPI-Parallel Tuning strategies on inhomogeneous scenarios
-  * Issues: [#410](https://github.com/AutoPas/AutoPas/issues/410)
-  * Find a metric to judge the similarity of subdomains
-  * Group tuning of similar subdomains
-  * Normalize tuning results of all subdomains and apply knowledge to others
-
 * **[POSSIBLE THESIS]** Hierarchical tuning
   * Create a tuning strategy that represents configurations as a hierarchical structure
   * Tuning via decision Trees
@@ -85,7 +75,3 @@ How to read this document:
   * Extend MD-Flexible to DEM -> new functors and particles
   * Other time integration methods
   * Generate an executable for each simulation type.
-
-* **[RESERVED<!--Jacky-->]** MD-Flexible MPI Parallel
-  * Regular Domain Decomposition
-  * Simple Load Balancing (Diffusive -> ALL?)
