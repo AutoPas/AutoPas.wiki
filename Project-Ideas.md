@@ -19,6 +19,10 @@ How to read this document:
   * in-place sorting
   * [Issues can be found here](https://github.com/AutoPas/AutoPas/projects/2)
 
+* **[MORE INPUT NEEDED]** Other Tree based container
+  * [Ball Tree](https://en.wikipedia.org/wiki/Ball_tree) -> How to find "dimension of greatest spread" efficiently?
+  * [M-Tree](https://en.wikipedia.org/wiki/M-tree)
+
 * **[MORE INPUT NEEDED]** Reference Container style for all containers 
   * Could lead to more efficient conversion between containers
   * Depends on further investigation of LCR
