@@ -34,7 +34,7 @@ How to read this document:
 
 * **[POSSIBLE THESIS]** Investigation into VCL
   * Performance analysis
-  * Build clusters via Octree
+  * Build clusters via (Oct)ree?
 
 ### Parallelization
 
