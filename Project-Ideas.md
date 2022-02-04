@@ -12,7 +12,8 @@ How to read this document:
 ## Algorithms
 
 ### Container
-* **[RESERVED<!--Jonas-->]** Sorted Neighbor Algorithms:
+* **[Possible ?]** Sorted Neighbor Algorithms:
+  * ToDo: Check what is already implemented in AutoPas
   * Reference Containers: Sort particles by cells or similar. When sorting happens in-place memory allocation should be ok-ish-er
   * Pseudo Verlet Lists paper -> Cell-based, sort for cell interaction, for every particle store start/stop index
   * Look at different sorting algorithms
@@ -20,6 +21,8 @@ How to read this document:
   * [Issues can be found here](https://github.com/AutoPas/AutoPas/projects/2)
 
 * **[MORE INPUT NEEDED]** Other Tree based container
+  * There already exists a working Octree Container
+  * Optimize existing Octree implementation
   * [Ball Tree](https://en.wikipedia.org/wiki/Ball_tree) -> How to find "dimension of greatest spread" efficiently?
   * [M-Tree](https://en.wikipedia.org/wiki/M-tree)
 
@@ -35,6 +38,7 @@ How to read this document:
 * **[POSSIBLE THESIS]** Investigation into VCL
   * Performance analysis
   * Build clusters via (Oct)ree?
+  * Issues: [#396](https://github.com/AutoPas/AutoPas/issues/396) [#574](https://github.com/AutoPas/AutoPas/issues/574) [#437](https://github.com/AutoPas/AutoPas/issues/437)
 
 ### Parallelization
 
@@ -45,13 +49,10 @@ How to read this document:
   * Check if there is one that also covers ARM
 
 * **[RESERVED<!--Ludwig via Kokkos-->]** Functor as lambda
-  * replace iterators with `AutoPas::for_each`
+  * ~replace iterators with `AutoPas::for_each`~ Done
   * SoA generation from AoS on the fly by shuffling. [Relevant article](https://software.intel.com/en-us/articles/3d-vector-normalization-using-256-bit-intel-advanced-vector-extensions-intel-avx)
   * Permutations
   * Multi-centered Molecules
-
-* **[RESERVED<!--evtl Tobias via Performance Analysis-->]** Efficient VCL
-  * Issues: [#396](https://github.com/AutoPas/AutoPas/issues/396) [#574](https://github.com/AutoPas/AutoPas/issues/574) [#437](https://github.com/AutoPas/AutoPas/issues/437)
 
 ## AutoTuning
 
@@ -74,8 +75,9 @@ How to read this document:
 ## Software Design
 
 ### MD-Flexible
-* **[RESERVED<!--Raphael-->]** New N-Body Simulation Types
-  * Extend MD-Flexible to SPH -> other functors and particles
+* **[Possible Thesis]** New N-Body Simulation Types
+  * Extend MD-Flexible to SPH -> other functors and particles 
   * Extend MD-Flexible to DEM -> new functors and particles
+    * There already exists a DEM Variant that might need updating: https://github.com/TheH0bbit/AutoPas_DEM
   * Other time integration methods
-  * Generate an executable for each simulation type.
+  * Generate an executable for each simulation type from one code-base
