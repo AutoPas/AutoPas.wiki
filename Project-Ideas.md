@@ -56,6 +56,7 @@ How to read this document:
 
 ## AutoTuning
 
+###
 * **[MORE INPUT NEEDED]** Reinforcement learning
 
 * **[MORE INPUT NEEDED]** Precision Comparisons-> Tuning?
@@ -81,3 +82,5 @@ How to read this document:
     * There already exists a DEM Variant that might need updating: https://github.com/TheH0bbit/AutoPas_DEM
   * Other time integration methods
   * Generate an executable for each simulation type from one code-base
+
+* **[POSSIBLE THESIS]** AutoTuning the integrator used in the simulation
