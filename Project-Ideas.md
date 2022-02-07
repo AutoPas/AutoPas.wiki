@@ -35,7 +35,7 @@ How to read this document:
   * Look for arbitrary inefficiencies and resolve them
   * Issues: [#434](https://github.com/AutoPas/AutoPas/issues/434) [#321](https://github.com/AutoPas/AutoPas/issues/321)
 
-* **[POSSIBLE THESIS]** Investigation into Verlet-Cluster-Lists
+* **[POSSIBLE THESIS]** Investigation into Verlet-Cluster-Lists (VCL)
   * Performance analysis
   * Build clusters via (Oct)ree?
   * Issues: [#396](https://github.com/AutoPas/AutoPas/issues/396) [#574](https://github.com/AutoPas/AutoPas/issues/574) [#437](https://github.com/AutoPas/AutoPas/issues/437)
