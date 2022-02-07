@@ -38,7 +38,7 @@ How to read this document:
 * **[POSSIBLE THESIS]** Investigation into Verlet-Cluster-Lists (VCL)
   * Performance analysis
   * Build clusters via (Oct)ree?
-  * Issues: [#396](https://github.com/AutoPas/AutoPas/issues/396) [#574](https://github.com/AutoPas/AutoPas/issues/574) [#437](https://github.com/AutoPas/AutoPas/issues/437)
+  * Issues: ~[#396](https://github.com/AutoPas/AutoPas/issues/396)~ ~[#574](https://github.com/AutoPas/AutoPas/issues/574)~ [#437](https://github.com/AutoPas/AutoPas/issues/437)
 
 ### Parallelization
 
