@@ -12,13 +12,19 @@ How to read this document:
 ## Algorithms
 
 ### Container
-* **[Possible ?]** Sorted Neighbor Algorithms:
+* **[RESERVED<!--Philip-->]** Sorted Neighbor Algorithms:
   * ToDo: Check what is already implemented in AutoPas
   * Reference Containers: Sort particles by cells or similar. When sorting happens in-place memory allocation should be ok-ish-er
   * Pseudo Verlet Lists paper -> Cell-based, sort for cell interaction, for every particle store start/stop index
   * Look at different sorting algorithms
   * in-place sorting
   * [Issues can be found here](https://github.com/AutoPas/AutoPas/projects/2)
+
+* **[POSSIBLE TESIS]** Verlet Lists via Bitmask
+  * Based on Linked Cells
+  * Instead of neighbor lists have a bitmask which neighbors are "within the list (cutoff + skin)"
+  * Advantage: contiguous memory access on all particles
+  * Tradeoff: needs to iterate over all particles (like LC) but distance calculations need to be only done for things marked by the bitset (like VL)
 
 * **[MORE INPUT NEEDED]** Other Tree based container
   * There already exists a working Octree Container
@@ -44,11 +50,12 @@ How to read this document:
 
 ### Vectorization
 
-* **[POSSIBLE THESIS]** Intrinsics Wrappers
+* **[POSSIBLE THESIS?]** Intrinsics Wrappers
   * Rewrite LJFunctorAVX with an intrinsic wrapper library
   * Check if there is one that also covers ARM
 
-* **[RESERVED<!--Ludwig via Kokkos-->]** Functor as lambda
+* **[POSSIBLE THESIS]** Functor as lambda
+  * Might need some previous thought on how to actually do that.
   * ~replace iterators with `AutoPas::for_each`~ Done
   * SoA generation from AoS on the fly by shuffling. [Relevant article](https://software.intel.com/en-us/articles/3d-vector-normalization-using-256-bit-intel-advanced-vector-extensions-intel-avx)
   * Permutations
