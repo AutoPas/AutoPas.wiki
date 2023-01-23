@@ -12,7 +12,7 @@ How to read this document:
 ## Algorithms
 
 ### Container
-* **[RESERVED<!--Philip-->]** Sorted Neighbor Algorithms:
+* Sorted Neighbor Algorithms:
   * ToDo: Check what is already implemented in AutoPas
   * Reference Containers: Sort particles by cells or similar. When sorting happens in-place memory allocation should be ok-ish-er
   * Pseudo Verlet Lists paper -> Cell-based, sort for cell interaction, for every particle store start/stop index
@@ -36,7 +36,7 @@ How to read this document:
   * Could lead to more efficient conversion between containers
   * Depends on further investigation of LCR
 
-* **[RESERVED<!--Tobias-->]** Performance analysis and optimization
+* **[MORE INPUT NEEDED]** Performance analysis and optimization
   * for_each instead of iterators -> #434
   * Look for arbitrary inefficiencies and resolve them
   * Issues: [#434](https://github.com/AutoPas/AutoPas/issues/434) [#321](https://github.com/AutoPas/AutoPas/issues/321)
