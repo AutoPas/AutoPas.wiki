@@ -20,11 +20,16 @@ How to read this document:
   * in-place sorting
   * [Issues can be found here](https://github.com/AutoPas/AutoPas/projects/2)
 
-* **[POSSIBLE TESIS]** Verlet Lists via Bitmask
+* **[POSSIBLE THESIS]** Verlet Lists via Bitmask
   * Based on Linked Cells
   * Instead of neighbor lists have a bitmask which neighbors are "within the list (cutoff + skin)"
   * Advantage: contiguous memory access on all particles
   * Tradeoff: needs to iterate over all particles (like LC) but distance calculations need to be only done for things marked by the bitset (like VL)
+
+* **[POSSIBLE THESIS]** Smart rebuild strategies for Verlet Lists
+  * Only rebuild when something moved too far
+  * Only rebuild locally
+  * Issues [#36](https://github.com/AutoPas/AutoPas/issues/36)
 
 * **[MORE INPUT NEEDED]** Other Tree based container
   * There already exists a working Octree Container
