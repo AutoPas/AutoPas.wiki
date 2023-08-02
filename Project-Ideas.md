@@ -50,6 +50,8 @@ How to read this document:
 
 ### Vectorization
 
+* **[POSSIBLE THESIS?]** Vectorisation of 3-body potentials
+
 * **[POSSIBLE THESIS?]** Intrinsics Wrappers
   * Rewrite LJFunctorAVX with an intrinsic wrapper library
   * Check if there is one that also covers ARM
