@@ -65,10 +65,10 @@ How to read this document:
 
 ## AutoTuning
 
-###
 * **[MORE INPUT NEEDED]** Precision Comparisons-> Tuning?
 
 * **[POSSIBLE THESIS]** Hierarchical tuning
+  * Simple version: First, test one configuration of every container, then fix that and go to the next parameter.
   * Create a tuning strategy that represents configurations as a hierarchical structure
   * Tuning via decision Trees
   * Fuzzy logic (?)
