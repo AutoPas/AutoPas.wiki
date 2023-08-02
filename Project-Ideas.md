@@ -64,8 +64,6 @@ How to read this document:
 ## AutoTuning
 
 ###
-* **[MORE INPUT NEEDED]** Reinforcement learning
-
 * **[MORE INPUT NEEDED]** Precision Comparisons-> Tuning?
 
 * **[POSSIBLE THESIS]** Hierarchical tuning
@@ -90,4 +88,3 @@ How to read this document:
   * Other time integration methods
   * Generate an executable for each simulation type from one code-base
 
-* **[POSSIBLE THESIS]** AutoTuning the integrator used in the simulation
