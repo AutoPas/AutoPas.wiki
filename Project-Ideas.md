@@ -79,11 +79,19 @@ How to read this document:
 
 ## Software Design
 
-### MD-Flexible
+## MD-Flexible
 * **[Possible Thesis]** New N-Body Simulation Types
   * Extend MD-Flexible to SPH -> other functors and particles 
   * Extend MD-Flexible to DEM -> new functors and particles
     * There already exists a DEM Variant that might need updating: https://github.com/TheH0bbit/AutoPas_DEM
   * Other time integration methods
   * Generate an executable for each simulation type from one code-base
+
+* **[Possible Thesis]** Smoothed Lennard-Jones and Argon simulation
+* Add the smoothed lennard-jones functor
+* Profile and optimise the smoothed LJ functor
+* Create the cooling/super-cooling Argon simulation from the MD Lab course and add to md-flexible inputs
+* Trial AutoPas' tuning on this simulation
+
+
 
