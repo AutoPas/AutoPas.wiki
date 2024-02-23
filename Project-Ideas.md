@@ -88,10 +88,10 @@ How to read this document:
   * Generate an executable for each simulation type from one code-base
 
 * **[Possible Thesis]** Smoothed Lennard-Jones and Argon simulation
-* Add the smoothed lennard-jones functor
-* Profile and optimise the smoothed LJ functor
-* Create the cooling/super-cooling Argon simulation from the MD Lab course and add to md-flexible inputs
-* Trial AutoPas' tuning on this simulation
+  * Add the smoothed lennard-jones functor
+  * Profile and optimise the smoothed LJ functor
+  * Create the cooling/super-cooling Argon simulation from the MD Lab course and add to md-flexible inputs
+  * Trial AutoPas' tuning on this simulation
 
 
 
