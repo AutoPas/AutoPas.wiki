@@ -87,7 +87,7 @@ How to read this document:
   * Other time integration methods
   * Generate an executable for each simulation type from one code-base
 
-* **[Possible Thesis]** Smoothed Lennard-Jones and Argon simulation
+* **[Possible Thesis]** Smoothed Lennard-Jones and Argon simulation <!--- Contact: Sam --->
   * Add the smoothed lennard-jones functor
   * Profile and optimise the smoothed LJ functor
   * Create the cooling/super-cooling Argon simulation from the MD Lab course and add to md-flexible inputs
