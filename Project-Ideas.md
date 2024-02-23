@@ -71,9 +71,9 @@ How to read this document:
   * If applicable map the hierarchical format on existing strategies.
   * Issues: [#557](https://github.com/AutoPas/AutoPas/issues/557) [#426](https://github.com/AutoPas/AutoPas/issues/426)
 
-* **[MORE INPUT NEEDED]** More sophisticated extrapolation algorithms {::comment}
-I don't think that this is viable as I found that even linear regression is too expensive but happy to be proven wrong
-{:/comment}
+* **[MORE INPUT NEEDED]** More sophisticated extrapolation algorithms <!--
+Sam: I don't think that this is viable as I found that even linear regression is too expensive but happy to be proven wrong
+-->
   * Currently predictive-tuning uses regression or some form of Newton or Lagrange polynomial.
   * Look at things like e.g. Richardson Extrapolation
   * Analyse behavior in different changing scenarios: linear (e.g. Spinodal Decomposition), chaotic (exploding liquid), oscillating (???)
@@ -89,7 +89,7 @@ I don't think that this is viable as I found that even linear regression is too 
   * Other time integration methods
   * Generate an executable for each simulation type from one code-base
 
-* **[Possible Thesis]** Smoothed Lennard-Jones and Argon simulation <!--- Contact: Sam --->
+* **[Possible Thesis]** Smoothed Lennard-Jones and Argon simulation <!-- Contact: Sam -->
   * Add the smoothed lennard-jones functor
   * Profile and optimise the smoothed LJ functor
   * Create the cooling/super-cooling Argon simulation from the MD Lab course and add to md-flexible inputs
