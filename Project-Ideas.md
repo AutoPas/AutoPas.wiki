@@ -20,16 +20,11 @@ How to read this document:
   * in-place sorting
   * [Issues can be found here](https://github.com/AutoPas/AutoPas/projects/2)
 
-* **[POSSIBLE THESIS]** Verlet Lists via Bitmask
+* **[MORE INPUT NEEDED]** Verlet Lists via Bitmask
   * Based on Linked Cells
   * Instead of neighbor lists have a bitmask which neighbors are "within the list (cutoff + skin)"
   * Advantage: contiguous memory access on all particles
   * Tradeoff: needs to iterate over all particles (like LC) but distance calculations need to be only done for things marked by the bitset (like VL)
-
-* **[POSSIBLE THESIS]** Smart rebuild strategies for Verlet Lists
-  * Only rebuild when something moved too far
-  * Only rebuild locally
-  * Issues [#36](https://github.com/AutoPas/AutoPas/issues/36)
 
 * **[MORE INPUT NEEDED]** Other Tree based container
   * There already exists a working Octree Container
@@ -55,11 +50,7 @@ How to read this document:
 
 ### Vectorization
 
-* **[POSSIBLE THESIS?]** Vectorisation of 3-body potentials
-
-* **[POSSIBLE THESIS?]** Intrinsics Wrappers
-  * Rewrite LJFunctorAVX with an intrinsic wrapper library
-  * Check if there is one that also covers ARM
+* **[RESERVED]** Vectorisation of 3-body potentials
 
 * **[POSSIBLE THESIS]** Functor as lambda
   * Might need some previous thought on how to actually do that.
@@ -72,7 +63,7 @@ How to read this document:
 
 * **[MORE INPUT NEEDED]** Precision Comparisons-> Tuning?
 
-* **[POSSIBLE THESIS]** Hierarchical tuning
+* **[RESERVED]** Hierarchical tuning
   * Simple version: First, test one configuration of every container, then fix that and go to the next parameter.
   * Create a tuning strategy that represents configurations as a hierarchical structure
   * Tuning via decision Trees
@@ -80,10 +71,11 @@ How to read this document:
   * If applicable map the hierarchical format on existing strategies.
   * Issues: [#557](https://github.com/AutoPas/AutoPas/issues/557) [#426](https://github.com/AutoPas/AutoPas/issues/426)
 
-* **[MORE INPUT NEEDED]** More sophisticated extrapolation algorithms
+* **[MORE INPUT NEEDED]** More sophisticated extrapolation algorithms <!--- I don't think that this is viable as I found that even linear regression is too expensive but happy to be proven wrong --->
   * Currently predictive-tuning uses regression or some form of Newton or Lagrange polynomial.
   * Look at things like e.g. Richardson Extrapolation
   * Analyse behavior in different changing scenarios: linear (e.g. Spinodal Decomposition), chaotic (exploding liquid), oscillating (???)
+
 
 ## Software Design
 
