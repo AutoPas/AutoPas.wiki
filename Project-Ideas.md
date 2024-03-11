@@ -59,6 +59,17 @@ How to read this document:
   * Permutations
   * Multi-centered Molecules
 
+* **[POSSIBLE THESIS**] Hardware-ambiguous functors <!-- Contact: Sam -->
+  * Current functors are hardcoded to some specific vector instruction
+  * Rewrite using Google Highway
+  * There is a big question of what amount of particles to interact from each SoA. For example
+    * With AVX512, we have 8 doubles in vector registers
+    * Do we interact one particle from SoA 1 with 8 other particles from SoA 2 (denote 1x8)? Or 2x4 or 4x2 or 8x1?
+    * We might not get the optimal results from filling the entire register: Consider also 1x4
+    * We might get optimal results by repeating the filling by applying permutations. E.g. 8x8 with the second register being rotated 8 times
+  * There are so many options, how do we do the above systematically? Is there existing works on this problem? Is an optimal solution to the above transferable between SoA Single, Pair, and Verlet (and cluster lists)?
+  * Implement or extend a microbenchmarking tool to tune the above and trial this out on several different architectures.
+
 ## AutoTuning
 
 * **[MORE INPUT NEEDED]** Precision Comparisons-> Tuning?
@@ -78,10 +89,12 @@ Sam: I don't think that this is viable as I found that even linear regression is
   * Look at things like e.g. Richardson Extrapolation
   * Analyse behavior in different changing scenarios: linear (e.g. Spinodal Decomposition), chaotic (exploding liquid), oscillating (???)
 
+* **[RESERVED]** Develop microbenchmarking framework to tuning some components of AutoPas that shouldn't be tuned during the simulation (e.g. use of sorting in Linked Cells)
+
 
 ## Software Design
 
-## MD-Flexible
+## MD-Flexible / Molecular Dynamics Library
 * **[Possible Thesis]** New N-Body Simulation Types
   * Extend MD-Flexible to SPH -> other functors and particles 
   * Extend MD-Flexible to DEM -> new functors and particles
@@ -94,6 +107,11 @@ Sam: I don't think that this is viable as I found that even linear regression is
   * Profile and optimise the smoothed LJ functor
   * Create the cooling/super-cooling Argon simulation from the MD Lab course and add to md-flexible inputs
   * Trial AutoPas' tuning on this simulation
+
+* **[Possible Thesis]** Implement the electrostatic (& Dipole/Quadrupole) forces <!-- Contact: Sam -->
+  * Implement these forces for simple single-site molecules
+  * Optimise these force kernels
+  * Extend the forces to multi-site molecules
 
 
 
