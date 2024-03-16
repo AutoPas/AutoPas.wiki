@@ -59,7 +59,7 @@ How to read this document:
   * Permutations
   * Multi-centered Molecules
 
-* **[POSSIBLE THESIS**] Hardware-ambiguous functors <!-- Contact: Sam -->
+* **[RESERVED]** Hardware-ambiguous functors <!-- Contact: Sam, Reserved for LUis Gall -->
   * Current functors are hardcoded to some specific vector instruction
   * Rewrite using Google Highway
   * There is a big question of what amount of particles to interact from each SoA. For example
@@ -90,6 +90,12 @@ Sam: I don't think that this is viable as I found that even linear regression is
   * Analyse behavior in different changing scenarios: linear (e.g. Spinodal Decomposition), chaotic (exploding liquid), oscillating (???)
 
 * **[RESERVED]** Develop microbenchmarking framework to tuning some components of AutoPas that shouldn't be tuned during the simulation (e.g. use of sorting in Linked Cells)
+
+* **[POSSIBLE THESIS]** Descion Trees / Random Forests as tuning strategy <!-- Contact: Sam -->
+  * Descion Trees which learn relationships from scenario based components to optimal algorithms.
+  * As a start, the live info can be used as the input. But potentially other inputs would be better
+  * The big difficulty is not learning a DT/RF but how to design the data for the input
+
 
 
 ## Software Design
