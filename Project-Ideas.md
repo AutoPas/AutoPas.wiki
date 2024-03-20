@@ -113,6 +113,7 @@ Sam: I don't think that this is viable as I found that even linear regression is
   * Profile and optimise the smoothed LJ functor
   * Create the cooling/super-cooling Argon simulation from the MD Lab course and add to md-flexible inputs
   * Trial AutoPas' tuning on this simulation
+  * Probably best to split the normal and the smoothed parts into separate vectorised loops for SoA variants.
 
 * **[Possible Thesis]** Implement the electrostatic (& Dipole/Quadrupole) forces <!-- Contact: Sam -->
   * Implement these forces for simple single-site molecules
