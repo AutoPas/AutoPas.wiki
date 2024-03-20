@@ -59,7 +59,7 @@ How to read this document:
   * Permutations
   * Multi-centered Molecules
 
-* **[RESERVED]** Hardware-ambiguous functors <!-- Contact: Sam, Reserved for LUis Gall -->
+* **[RESERVED]** Performance Portable functors <!-- Contact: Sam, Reserved for LUis Gall -->
   * Current functors are hardcoded to some specific vector instruction
   * Rewrite using Google Highway
   * There is a big question of what amount of particles to interact from each SoA. For example
@@ -68,6 +68,7 @@ How to read this document:
     * We might not get the optimal results from filling the entire register: Consider also 1x4
     * We might get optimal results by repeating the filling by applying permutations. E.g. 8x8 with the second register being rotated 8 times
   * There are so many options, how do we do the above systematically? Is there existing works on this problem? Is an optimal solution to the above transferable between SoA Single, Pair, and Verlet (and cluster lists)?
+  * They may be some pipelining benefits to manually overlapping some loops (see LJFunctorSVE.h). Invesitgate if there is benefit to doing this and if this should also be tuned.
   * Implement or extend a microbenchmarking tool to tune the above and trial this out on several different architectures.
 
 ## AutoTuning
