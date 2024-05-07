@@ -109,14 +109,14 @@ Sam: I don't think that this is viable as I found that even linear regression is
   * Other time integration methods
   * Generate an executable for each simulation type from one code-base
 
-* **[Possible Thesis]** Smoothed Lennard-Jones and Argon simulation <!-- Contact: Sam -->
+* **[Reserved]** Smoothed Lennard-Jones and Argon simulation <!-- Contact: Sam -->
   * Add the smoothed lennard-jones functor
   * Profile and optimise the smoothed LJ functor
   * Create the cooling/super-cooling Argon simulation from the MD Lab course and add to md-flexible inputs
   * Trial AutoPas' tuning on this simulation
   * Probably best to split the normal and the smoothed parts into separate vectorised loops for SoA variants.
 
-* **[Possible Thesis]** Implement the electrostatic (& Dipole/Quadrupole) forces <!-- Contact: Sam -->
+* **[Reserved]** Implement the electrostatic (& Dipole/Quadrupole) forces <!-- Contact: Sam -->
   * Implement these forces for simple single-site molecules
   * Optimise these force kernels
   * Extend the forces to multi-site molecules
