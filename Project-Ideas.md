@@ -55,7 +55,7 @@ How to read this document:
 * **[POSSIBLE THESIS]** Functor as lambda
   * Might need some previous thought on how to actually do that.
   * ~replace iterators with `AutoPas::for_each`~ Done
-  * SoA generation from AoS on the fly by shuffling. [Relevant article](https://software.intel.com/en-us/articles/3d-vector-normalization-using-256-bit-intel-advanced-vector-extensions-intel-avx)
+  * SoA generation from AoS on the fly by shuffling. [Relevant article](https://web.archive.org/web/20150901184738/https://software.intel.com/en-us/articles/3d-vector-normalization-using-256-bit-intel-advanced-vector-extensions-intel-avx/)
   * Permutations
   * Multi-centered Molecules
 
