@@ -121,5 +121,17 @@ Sam: I don't think that this is viable as I found that even linear regression is
   * Optimise these force kernels
   * Extend the forces to multi-site molecules
 
+* **[POSSIBLE THESIS]** r-RESPA multiple timestepping for Lennard-Jones with different cutoffs and its impact on AutoPas' algorithmic choices
+  * Implement the r-RESPA multiple time-stepping method such Lennard-Jones forces are calculated frequently with short cutoffs and infrequently with long cutoffs in md-flexible
+  * Potentially:
+    * AutoPas uses the longer cutoff for internal algorithms. Actually LJ Functor can be called with different cutoffs, provided shorter than AutoPas' internal cutoff. 
+    * AutoPas uses the shorter cutoff by default. Then, when the longer cutoff is used, either
+      * Rebuild the entire data structure (probably best to force Linked Cells).
+      * Use AutoPas' region iterators
+      * Something else?
+    * AutoPas uses the shorter cutoff, but short cutoff + skin >= long cutoff. Immediately after rebuilding containers, the data structure will be able to calculate the long cutoff force without missing interactions. So force rebuilds whenever doing the long cutoff force.
+  * Compare some of the above methods, or think of a good reason why they aren't suitable and worth exploring.
+  * How do you stop the different length cutoff calls from messing with AutoPas' algorithm-selection?
+  * How does the use of the r-RESPA method affect the algorithm choice?
 
 
