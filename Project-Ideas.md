@@ -90,7 +90,10 @@ Sam: I don't think that this is viable as I found that even linear regression is
   * Look at things like e.g. Richardson Extrapolation
   * Analyse behavior in different changing scenarios: linear (e.g. Spinodal Decomposition), chaotic (exploding liquid), oscillating (???)
 
-* **[RESERVED]** Develop microbenchmarking framework to tuning some components of AutoPas that shouldn't be tuned during the simulation (e.g. use of sorting in Linked Cells)
+* **[POSSIBLE THESIS TOPIC]** Develop microbenchmarking framework to tuning some components of AutoPas that shouldn't be tuned during the simulation (e.g. use of sorting in Linked Cells)
+  * Look at existing software and see what can be used for AutoPas
+    * E.g. Kernel Tuner, Google Benchmark
+  * Framework should be easily extendible
 
 * **[POSSIBLE THESIS]** Descion Trees / Random Forests as tuning strategy <!-- Contact: Sam -->
   * Descion Trees which learn relationships from scenario based components to optimal algorithms.
