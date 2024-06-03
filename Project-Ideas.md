@@ -95,7 +95,7 @@ Sam: I don't think that this is viable as I found that even linear regression is
     * E.g. Kernel Tuner, Google Benchmark
   * Framework should be easily extendible
 
-* **[POSSIBLE THESIS]** Descion Trees / Random Forests as tuning strategy <!-- Contact: Sam -->
+* **[RESERVED]** Descion Trees / Random Forests as tuning strategy <!-- Contact: Sam -->
   * Descion Trees which learn relationships from scenario based components to optimal algorithms.
   * As a start, the live info can be used as the input. But potentially other inputs would be better
   * The big difficulty is not learning a DT/RF but how to design the data for the input
