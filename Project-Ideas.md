@@ -46,6 +46,12 @@ How to read this document:
   * Build clusters via (Oct)ree?
   * Issues: ~[#396](https://github.com/AutoPas/AutoPas/issues/396)~ ~[#574](https://github.com/AutoPas/AutoPas/issues/574)~ [#437](https://github.com/AutoPas/AutoPas/issues/437)
 
+* **[POSSIBLE THESES]** Improvements to Verlet Lists <!-- Contact: Sam -->
+  * Use average flow of simulations to reduce number of rebuilds for simulations with overall flows.
+    * Cell management might be tricky.
+  * Move particles which move too fast to the buffer (so outside our standard container logic). Processing these particles will be slower but might allow for a few more iterations before we need to rebuild and could be faster overall. Will need a good metric for when to rebuild based on size of buffer.
+  * Look at reviving partially rebuilding neighbor lists (https://mediatum.ub.tum.de/node?id=1720413&change_language=en)
+
 ### Parallelization
 
 ### Vectorization
@@ -100,6 +106,12 @@ Sam: I don't think that this is viable as I found that even linear regression is
   * As a start, the live info can be used as the input. But potentially other inputs would be better
   * The big difficulty is not learning a DT/RF but how to design the data for the input
 
+* **[POSSIBLE THESIS TOPIC]** Skip configuration which take too long during tuning. <!-- Contact: Sam -->
+  * See #673 https://github.com/AutoPas/AutoPas/issues/673
+  * Skip configurations taking too long.
+  * This would have to be based on some estimate for how slow a configuration is (e.g. skip is 50% worse than current best config) gathered after at least one/two iteration(s)
+  * We could also abort during iterations if too slow (i.e. that it would be faster to reset forces and use another config). Would require a mechanic to reset forces so we would have to see a significant advantage from doing this to be worth the abortion mechanism.
+  * Could be improved with better metrics for the estimation based on some statistical analysis (could be an IDP with a statistics focus)
 
 
 ## Software Design
