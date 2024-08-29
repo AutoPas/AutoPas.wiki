@@ -52,10 +52,18 @@ How to read this document:
   * Move particles which move too fast to the buffer (so outside our standard container logic). Processing these particles will be slower but might allow for a few more iterations before we need to rebuild and could be faster overall. Will need a good metric for when to rebuild based on size of buffer.
   * Look at reviving partially rebuilding neighbor lists (https://mediatum.ub.tum.de/node?id=1720413&change_language=en)
 
-* **[POSSIBLE THESIS]** Verlet Cluster Lists C04 <!-- Contact: Sam -->
-  * Implement a 2D version of our Linked Cells C08 traversal for the towers of verlet cluster lists
+* **[POSSIBLE THESIS]** Hierarchical Grids as Container <!-- Contact: Sam -->
+  * Implement the hierarchical grids from MercuryDPM
+    * https://doi.org/10.1007/s40571-014-0020-9
+    * https://doi.org/10.1016/j.cpc.2011.12.019
+    * https://research.utwente.nl/en/publications/a-study-on-the-influence-of-the-particle-packing-fraction-on-the-
+  * Investigate the algorithm, including which parameters would benefit from AutoPas' algorithm selection.
+  * Investigate applying our colour-based traversals to this container.
 
 ### Parallelization
+
+* **[MORE INPUT NEEDED]** Verlet Cluster Lists C04 <!-- Contact: Sam -->
+  * Implement a 2D version of our Linked Cells C08 traversal for the towers of verlet cluster lists
 
 ### Vectorization
 
