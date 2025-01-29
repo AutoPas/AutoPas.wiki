@@ -46,13 +46,13 @@ How to read this document:
   * Build clusters via (Oct)ree?
   * Issues: ~[#396](https://github.com/AutoPas/AutoPas/issues/396)~ ~[#574](https://github.com/AutoPas/AutoPas/issues/574)~ [#437](https://github.com/AutoPas/AutoPas/issues/437)
 
-* **[POSSIBLE THESES]** Improvements to Verlet Lists <!-- Contact: Sam -->
+* **[RESERVED]** Improvements to Verlet Lists <!-- Contact: Sam -->
   * Use average flow of simulations to reduce number of rebuilds for simulations with overall flows.
     * Cell management might be tricky.
   * Move particles which move too fast to the buffer (so outside our standard container logic). Processing these particles will be slower but might allow for a few more iterations before we need to rebuild and could be faster overall. Will need a good metric for when to rebuild based on size of buffer.
   * Look at reviving partially rebuilding neighbor lists (https://mediatum.ub.tum.de/node?id=1720413&change_language=en)
 
-* **[POSSIBLE THESIS]** Hierarchical Grids as Container <!-- Contact: Sam -->
+* **[RESERVED]** Hierarchical Grids as Container <!-- Contact: Sam -->
   * Implement the hierarchical grids from MercuryDPM
     * https://doi.org/10.1007/s40571-014-0020-9
     * https://doi.org/10.1016/j.cpc.2011.12.019
@@ -67,8 +67,6 @@ How to read this document:
 
 ### Vectorization
 
-* **[RESERVED]** Vectorisation of 3-body potentials
-
 * **[POSSIBLE THESIS]** Functor as lambda
   * Might need some previous thought on how to actually do that.
   * ~replace iterators with `AutoPas::for_each`~ Done
@@ -76,38 +74,26 @@ How to read this document:
   * Permutations
   * Multi-centered Molecules
 
-* **[RESERVED]** Performance Portable functors <!-- Contact: Sam, Reserved for LUis Gall -->
-  * Current functors are hardcoded to some specific vector instruction
-  * Rewrite using Google Highway
-  * There is a big question of what amount of particles to interact from each SoA. For example
-    * With AVX512, we have 8 doubles in vector registers
-    * Do we interact one particle from SoA 1 with 8 other particles from SoA 2 (denote 1x8)? Or 2x4 or 4x2 or 8x1?
-    * We might not get the optimal results from filling the entire register: Consider also 1x4
-    * We might get optimal results by repeating the filling by applying permutations. E.g. 8x8 with the second register being rotated 8 times
-  * There are so many options, how do we do the above systematically? Is there existing works on this problem? Is an optimal solution to the above transferable between SoA Single, Pair, and Verlet (and cluster lists)?
-  * They may be some pipelining benefits to manually overlapping some loops (see LJFunctorSVE.h). Invesitgate if there is benefit to doing this and if this should also be tuned.
-  * Implement or extend a microbenchmarking tool to tune the above and trial this out on several different architectures.
+* **[POSSIBLE THESIS]** Performance Portable functors <!-- Contact: Sam -->
+  * Follow-up project to Guided Research/Paper by Luis Gall (https://mediatum.ub.tum.de/node?id=1759713&change_language=en)
+  * The paper investigated different vectorisation patterns. E.g. With AVX512, we have 8 doubles in vector registers. The paper questioned whether it is best to interact one particle from SoA 1 with 8 other particles from SoA 2 (denote 1x8)? Or 2x4 or 4x2 or 8x1? By best, this could mean fastest or more energy efficient.
+  * Some follow-up questions:
+    * The paper considered applying the patterns globally. Could this be improved by applying them on a cell-interaction by cell-interaction basis?
+    * Some patterns were not considered. E.g.
+      * Not filling the entire register e.g. 1x4
+      * Applying permutations. E.g. 8x8 with the second register being rotated 8 times
+    * Extensions to Verlet Lists were not considered (this would require a significant amount of work)
+    * Comparisons between the patterns on different architectures e.g. old AVX2 or SVE.
+    * There may be some pipelining benefits to manually overlapping some loops (see LJFunctorSVE.h). Invesitgate if there is benefit to doing this and if this should also be tuned.
 
 ## AutoTuning
 
 * **[MORE INPUT NEEDED]** Precision Comparisons-> Tuning?
 
-* **[POSSIBLE THESIS]** Hierarchical tuning
-  * Simple version: First, test one configuration of every container, then fix that and go to the next parameter.
-  * Create a tuning strategy that represents configurations as a hierarchical structure
-  * Tuning via decision Trees
-  * Fuzzy logic (?)
-  * If applicable map the hierarchical format on existing strategies.
-  * Issues: [#557](https://github.com/AutoPas/AutoPas/issues/557) [#426](https://github.com/AutoPas/AutoPas/issues/426)
+* **[POSSIBLE THESIS]** Reinforcement Learning
+  * Follow-up to an old Bachelor's thesis (https://mediatum.ub.tum.de/node?id=1689703&change_language=en)
 
-* **[MORE INPUT NEEDED]** More sophisticated extrapolation algorithms <!--
-Sam: I don't think that this is viable as I found that even linear regression is too expensive but happy to be proven wrong
--->
-  * Currently predictive-tuning uses regression or some form of Newton or Lagrange polynomial.
-  * Look at things like e.g. Richardson Extrapolation
-  * Analyse behavior in different changing scenarios: linear (e.g. Spinodal Decomposition), chaotic (exploding liquid), oscillating (???)
-
-* **[POSSIBLE THESIS TOPIC]** Develop microbenchmarking framework to tuning some components of AutoPas that shouldn't be tuned during the simulation (e.g. use of sorting in Linked Cells)
+* **[POSSIBLE THESIS]** Develop microbenchmarking framework to tuning some components of AutoPas that shouldn't be tuned during the simulation (e.g. use of sorting in Linked Cells)
   * Look at existing software and see what can be used for AutoPas
     * E.g. Kernel Tuner, Google Benchmark
   * Framework should be easily extendible
@@ -117,7 +103,7 @@ Sam: I don't think that this is viable as I found that even linear regression is
   * As a start, the live info can be used as the input. But potentially other inputs would be better
   * The big difficulty is not learning a DT/RF but how to design the data for the input
 
-* **[POSSIBLE THESIS TOPIC]** Skip configuration which take too long during tuning. <!-- Contact: Sam -->
+* **[RESERVED]** Skip configuration which take too long during tuning. <!-- Contact: Sam -->
   * See #673 https://github.com/AutoPas/AutoPas/issues/673
   * Skip configurations taking too long.
   * This would have to be based on some estimate for how slow a configuration is (e.g. skip is 50% worse than current best config) gathered after at least one/two iteration(s)
@@ -135,19 +121,17 @@ Sam: I don't think that this is viable as I found that even linear regression is
   * Other time integration methods
   * Generate an executable for each simulation type from one code-base
 
-* **[Reserved]** Smoothed Lennard-Jones and Argon simulation <!-- Contact: Sam -->
-  * Add the smoothed lennard-jones functor
-  * Profile and optimise the smoothed LJ functor
-  * Create the cooling/super-cooling Argon simulation from the MD Lab course and add to md-flexible inputs
-  * Trial AutoPas' tuning on this simulation
-  * Probably best to split the normal and the smoothed parts into separate vectorised loops for SoA variants.
+* **[POSSIBLE THESIS, High Priority]** Improving MPI Load Balancing in md-flexible
+  * Investigate load-balancing methods/libraries in literature and those currently existing in AutoPas
+  * Investigate different computation load metrics
+  * investigate improving the MPI communication and halo exchange
 
 * **[Reserved]** Implement the electrostatic (& Dipole/Quadrupole) forces <!-- Contact: Sam -->
   * Implement these forces for simple single-site molecules
   * Optimise these force kernels
   * Extend the forces to multi-site molecules
 
-* **[POSSIBLE THESIS]** r-RESPA multiple timestepping for Lennard-Jones with different cutoffs and its impact on AutoPas' algorithmic choices
+* **[RESERVED]** r-RESPA multiple timestepping for Lennard-Jones with different cutoffs and its impact on AutoPas' algorithmic choices
   * Implement the r-RESPA multiple time-stepping method such Lennard-Jones forces are calculated frequently with short cutoffs and infrequently with long cutoffs in md-flexible
   * Potentially:
     * AutoPas uses the longer cutoff for internal algorithms. Actually LJ Functor can be called with different cutoffs, provided shorter than AutoPas' internal cutoff. 
@@ -159,5 +143,12 @@ Sam: I don't think that this is viable as I found that even linear regression is
   * Compare some of the above methods, or think of a good reason why they aren't suitable and worth exploring.
   * How do you stop the different length cutoff calls from messing with AutoPas' algorithm-selection?
   * How does the use of the r-RESPA method affect the algorithm choice?
+
+## Misc
+
+* **[POSSIBLE THESIS]** Integration of AutoPas into GROMACS/for use with the simulation of bio-molecules <!-- Contact: Sam -->
+  * This would be a hard thesis topic, and so I would need to see good grades or a strong evidence of good software development
+  * Integrate AutoPas into GROMACS so we can simulate bio-molecules
+  * If this proves infeasible, design a bio-molecular simulator from scratch
 
 
